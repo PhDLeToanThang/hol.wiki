@@ -3,7 +3,7 @@
 
 - Trong các khóa đào tạo của VMware Training, Microsoft Learn, ROBUSTA Technical and Training và Cisco Training, Hands-On Labs thường cung cấp một môi trường ảo hoá hoặc mô phỏng, trong đó học viên có thể thực hiện các bài thực hành, cài đặt, cấu hình và thử nghiệm các kỹ thuật và công nghệ liên quan đến các sản phẩm và giải pháp của các nhà cung cấp đó. Các bài thực hành này giúp học viên rèn kỹ năng thực tế, tìm hiểu về các tính năng và chức năng của các sản phẩm, và có cơ hội thực hành và gặp phải các vấn đề thực tế để giải quyết.
 
-ví dụ 1: [https://labs.hol.vmware.com/HOL/catalogs/ ](VMware HoL)
+_ví dụ 1:_ [VMware HoL](https://labs.hol.vmware.com/HOL/catalogs/)
 
 - Trong các khóa đào tạo này, Hands-On Labs thường được coi là một phần quan trọng để tăng cường hiệu quả học tập và cung cấp trải nghiệm thực tế cho học viên trong việc áp dụng kiến thức và kỹ năng của họ.
 
@@ -13,7 +13,8 @@ ví dụ 1: [https://labs.hol.vmware.com/HOL/catalogs/ ](VMware HoL)
 Các hãng công nghệ cạnh tranh nhau không đơn thuần về mặt sản phẩm, dịch vụ và truyền thông mà còn cạnh trạnh về nội dung đào tạo, tập huấn và công nghệ thực hành "Hand On Labs":
 1. - Bài labs thực hành sát thực tế, dễ và đầy đủ chi tiết vẫn là lợi thế số 1.
 1. - Những bài Labs lặp đi lặp lại hoặc cần tương tác giữa học viên và Giảng viên là lợi thế sô 2, chi phí tiết kiệm tài nguyên hệ thống...
-ví dụ 2: [https://atcom.vn/hol-isim/hol-2024/vlp-isim-player.htm?isim=hol-2447-01-ism_vsphere_gpu_tanzu.json](Module 5 - Manager Classes VM: Run ML workloads using NVIDIA vGPU in vSphere with Tanzu) 
+
+_ví dụ 2:_  [(Module 5 - Manager Classes VM: Run ML workloads using NVIDIA vGPU in vSphere with Tanzu) ](https://atcom.vn/hol-isim/hol-2024/vlp-isim-player.htm?isim=hol-2447-01-ism_vsphere_gpu_tanzu.json)
 
 **- Luận điểm:**
 Ý trên tiêu đề 2: đề cập đến việc xây dựng và vận hành hệ thống Hands-On Labs (HoL) và có interactive simulator labs, cùng với tích hợp GitHub, co-pilot và AI/ML ChatGPT vào trong quá trình thực hành trực tuyến, và cho rằng đây là lõi của cuộc cách mạng giáo dục đào tạo Công nghệ. 
