@@ -38,3 +38,7 @@ Dưới đây là một giải thích về ý này:
 1. Giảng viên đóng góp quan trọng vào sản xuất nội dung kỹ thuật số, từ đơn giản đến phức tạp, theo các mô đun trong giáo trình, từ nhập môn đến tối ưu hóa và xử lý sự cố. Các máy ảo sẽ được sử dụng như Appliance API và bash sh để chạy script SH nhẹ và nhanh chóng, dễ dàng nâng cấp phiên bản.
 
 1. Trợ giảng kỹ thuật sẽ hỗ trợ triển khai, sao chép và sao lưu để duy trì và vận hành các bài thực hành theo quy trình DevSecOps gần như tự động. Các nền tảng GitHub, GitLab và Git CLI sẽ được sử dụng để triển khai các bài labs một cách bán tự động hoặc tự động, có thể được vận hành bằng dòng lệnh script bởi giảng viên có kiến thức về ảo hoá điện toán đám mây như vRA, VCF, Cloud Deploy AI/ML và DevOps để hỗ trợ việc viết mã trên GitHub.
+
+**- Mô hình kiến trúc giải pháp:**
+
+![Mô hình kiến trúc và lõi của Cloud Edge](http://moocv3.cloud.edu.vn/CloudEdgeKernel.png)
