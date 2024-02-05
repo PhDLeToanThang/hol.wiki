@@ -42,3 +42,8 @@ Dưới đây là một giải thích về ý này:
 **- Mô hình kiến trúc giải pháp:**
 
 ![Mô hình kiến trúc và lõi của Cloud Edge](http://moocv3.cloud.edu.vn/CloudEdgeKernel.png)
+
+Các bạn có thể tham khảo 1: [Azure Bastion](https://azure.microsoft.com/en-us/products/azure-bastion/)
+![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/54a5fce4-20c3-48c8-830e-bff75cf5c367)
+
+Tham khảo 2: [Implementation and architecture](https://guacamole.apache.org/doc/gug/guacamole-architecture.html)
