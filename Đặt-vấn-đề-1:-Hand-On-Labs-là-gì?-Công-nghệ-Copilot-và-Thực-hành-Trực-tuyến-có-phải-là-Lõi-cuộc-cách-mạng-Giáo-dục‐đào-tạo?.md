@@ -43,8 +43,32 @@ Dưới đây là một giải thích về ý này:
 
 ![Mô hình kiến trúc và lõi của Cloud Edge](http://moocv3.cloud.edu.vn/CloudEdgeKernel.png)
 
-Các bạn có thể tham khảo 1: [Azure Bastion](https://azure.microsoft.com/en-us/products/azure-bastion/)
+* Tham khảo 1: [Azure Bastion](https://azure.microsoft.com/en-us/products/azure-bastion/)
+
 ![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/54a5fce4-20c3-48c8-830e-bff75cf5c367)
 
-Tham khảo 2: [Implementation and architecture](https://guacamole.apache.org/doc/gug/guacamole-architecture.html)
+
+
+Data Flow:
+1.
+2.
+3.
+4.
+5.
+
+# Chi tiết kịch bản:
+- Apache Guacamole là một cổng thông tin điều khiển máy tính từ xa (không yêu cầu cài ứng dụng remote máy trạm) và có các giao thức tiêu chuẩn như VNC, RDP, Telnet, SSH, xRDP, FreeRDP, K8s. 
+Vì nó không có ứng dụng máy trạm, nên người dùng của bạn không cần cài đặt bất cứ thứ gì. 
+Họ chỉ sử dụng trình duyệt web để truy cập từ xa vào máy ảo hoặc máy vật lý của bạn.
+
+- Để biết thêm thông tin về Guacamole và các thành phần bên trong của nó, hãy xem Triển khai và kiến trúc:
+
+* Tham khảo 2: [Implementation and architecture](https://guacamole.apache.org/doc/gug/guacamole-architecture.html)
+
 ![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/8536f2ba-821d-4e49-97ac-cbfe96955e96)
+
+# Giải pháp cũng sử dụng các thành phần:
+- Cân bằng tải (HAProxy)
+- Máy ảo có NGINX làm proxy reserved.
+- Tomcat như một dịch vụ ứng dụng.
+- Certbot để nhận chứng chỉ Lớp cổng bảo mật (SSL) miễn phí từ Let's Encrypt.
