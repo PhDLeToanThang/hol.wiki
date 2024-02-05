@@ -47,14 +47,12 @@ Dưới đây là một giải thích về ý này:
 
 ![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/54a5fce4-20c3-48c8-830e-bff75cf5c367)
 
-
-
-Data Flow:
-1.
-2.
-3.
-4.
-5.
+# Luồng dữ liệu:
+1. Người dùng bắt đầu kết nối qua internet.
+2. Kết nối từ người dùng được thiết lập bằng bộ cân bằng tải HAproxy.
+3. Bộ cân bằng tải HAproxy nhận quyền truy cập bên ngoài và điều hướng lưu lượng cho một - hai máy ảo trong tầng web FrontEnd
+4. Tầng web frontend giao tiếp với Cơ sở dữ liệu MySQL ở tầng dữ liệu (Cơ sở dữ liệu này lưu trữ thông tin đăng nhập, sự kiện truy cập và kết nối).
+5. Kết nối được thiết lập với các máy khách mục tiêu thông qua giao thức Secure Shell (SSH), Máy tính mạng ảo (VNC) hoặc Giao thức máy tính từ xa (RDP).
 
 # Chi tiết kịch bản:
 - Apache Guacamole là một cổng thông tin điều khiển máy tính từ xa (không yêu cầu cài ứng dụng remote máy trạm) và có các giao thức tiêu chuẩn như VNC, RDP, Telnet, SSH, xRDP, FreeRDP, K8s. 
@@ -68,7 +66,9 @@ Họ chỉ sử dụng trình duyệt web để truy cập từ xa vào máy ả
 ![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/8536f2ba-821d-4e49-97ac-cbfe96955e96)
 
 # Giải pháp cũng sử dụng các thành phần:
-- Cân bằng tải (HAProxy)
-- Máy ảo có NGINX làm proxy reserved.
-- Tomcat như một dịch vụ ứng dụng.
-- Certbot để nhận chứng chỉ Lớp cổng bảo mật (SSL) miễn phí từ Let's Encrypt.
+1. - Cân bằng tải (HAProxy)
+1. - Máy ảo có NGINX làm proxy reserved.
+1. - Tomcat như một dịch vụ ứng dụng.
+1. - Certbot để nhận chứng chỉ Lớp cổng bảo mật (SSL) miễn phí từ Let's Encrypt.
+
+# Các yêu cầu của bài luận:
