@@ -47,3 +47,4 @@ Các bạn có thể tham khảo 1: [Azure Bastion](https://azure.microsoft.com/
 ![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/54a5fce4-20c3-48c8-830e-bff75cf5c367)
 
 Tham khảo 2: [Implementation and architecture](https://guacamole.apache.org/doc/gug/guacamole-architecture.html)
+![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/8536f2ba-821d-4e49-97ac-cbfe96955e96)
