@@ -27,3 +27,7 @@ Dưới đây là lý do tại sao "Hand on Documents" gắn liền với bài L
 4. **Jupyter Notebook của lập trình Python**: Jupyter Notebook là một môi trường lập trình tương tác cho phép thực hiện và chia sẻ mã Python và các đoạn mã khác. Để hỗ trợ việc thực hiện các bài thực hành và tác vụ Python, "Hand on Documents" cung cấp hướng dẫn cụ thể và các ví dụ để người dùng có thể thực hiện các đoạn mã trong Jupyter Notebook và áp dụng kiến thức thực tế.
 
 Tóm lại, "Hand on Documents" hay "Tài liệu thực hành" là cần thiết trong việc xây dựng và vận hành các hệ thống như Hand on labs, công nghệ Copilot, interactive Simulator Labs và Jupyter Notebook. Chúng cung cấp hướng dẫn chi tiết và hỗ trợ người dùng trong việc thực hiện các bài thực hành trựctuyến và tương tác với các hệ thống và công nghệ liên quan. Tài liệu thực hành này giúp người dùng hiểu rõ hơn về các bước thực hiện, cấu hình và tận dụng tối đa các tính năng và chức năng của các hệ thống và công nghệ này.
+
+# 3. Tài liệu tham khảo toàn bộ về Pnetlab 4.x:
+ 
+https://github.com/PhDLeToanThang/handonlabs/blob/main/pnetlab.com%20Full%20Documents.pdf
