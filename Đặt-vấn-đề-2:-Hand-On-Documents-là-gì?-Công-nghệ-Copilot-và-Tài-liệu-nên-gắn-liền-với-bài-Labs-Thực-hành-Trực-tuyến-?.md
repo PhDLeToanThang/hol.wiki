@@ -42,22 +42,30 @@ https://github.com/PhDLeToanThang/handonlabs/blob/main/pnetlab.com%20Full%20Docu
 
 ![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/4c11de78-3234-4846-a8c8-ea24e1a93295)
 
-Chúc giải:
-(1). LAB TASK: 
+_**Chúc giải:**_
+
+(**1**). LAB TASK: 
 - Đây là nơi Giảng viên nhúng trực tiếp tài liệu dạng PDF, URL link Video: Youtube, Hp5, isim labs, media active presenter, bài thực hành tương tác giữa giảng viên và học viên, chấm điểm tự động chuẩn quiz scorm...
-- Giảng viên có thể đưa các bài thực hành mẫu dự án đầy đủ như: file .ipynb (py jupyter notebook), lập trình coding mẫu vscode... giúp học viên có thể copye/paste hoặc làm bài thực hành mẫu dễ dàng thuận lợi trên trình duyệt web không cần cài bất cứ phần mềm máy cá nhân.
+- Giảng viên có thể đưa các bài thực hành mẫu dự án đầy đủ như: file .ipynb (py jupyter notebook), lập trình coding mẫu vscode... giúp học viên có thể copy/paste hoặc làm bài thực hành mẫu dễ dàng thuận lợi trên trình duyệt web không cần cài bất cứ phần mềm máy cá nhân.
 
-(2). Màn/ vùng thiết kế, kéo thả các bài thực hành và các thành phần (thiết bị máy chủ, máy trạm, IoT, switch, router, firewall gateway) của Giảng viên và cũng là màn để Học viên dùng làm thực hành tương tác, từ cài/cấu hình/ triển khai/ lập trình...
+![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/f3de143a-2d1a-4567-9ea4-2355773c8815)
 
-(3). Màn terminal giúp Giảng viên viết lệnh CLi/SSH CLI/ Unix SH/Bash shell cấu hình, triển khai vận hành các trang thiết bị có trong bài thực hành.
+(**2**). Màn/ vùng thiết kế, kéo thả các bài thực hành và các thành phần (thiết bị máy chủ, máy trạm, IoT, switch, router, firewall gateway) của Giảng viên và cũng là màn để Học viên dùng làm thực hành tương tác, từ cài/cấu hình/ triển khai/ lập trình...
+
+(**3**). Màn terminal giúp Giảng viên viết lệnh CLi/SSH CLI/ Unix SH/Bash shell cấu hình, triển khai vận hành các trang thiết bị có trong bài thực hành.
 và cũng là màn thực hành bằng dòng lệnh cho Học viên làm bài.
 
-(4). Màn công cụ Wireshark dùng để tracert vs Tracking các gói tin, giúp Giảng viên cũng như Học viên có công cụ để kiểm tra tình trạng vận hành, mạng VLAN, PVLAN, LBN, IoT Hub transport ... 
+(**4**). Màn công cụ Wireshark dùng để tracert vs Tracking các gói tin, giúp Giảng viên cũng như Học viên có công cụ để kiểm tra tình trạng vận hành, mạng VLAN, PVLAN, LBN, IoT Hub transport ... 
 
-(5). Màn hình đếm giờ Counter Down, nếu như bài thực hành cũng bị kiểm soát ở trạng thái ôn/thi/kiểm tra chất lượng - thời gian làm bài thực hành.
+(**5**). Màn hình đếm giờ Countdown timer, nếu như bài thực hành cũng bị kiểm soát ở trạng thái đếm giờ ôn/thi/kiểm tra chất lượng - thời gian làm bài thực hành.
 
-(6). Các công cụ đang được dùng cho phần điều khiển/làm bài thực hành.
+![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/036481ff-ab22-4349-a53e-be8f1aa64737)
 
-(7). Vùng để Giảng viên thiết kế bài thực hành hoặc là vùng làm bài thực hành của Học viên.
+
+(**6**). Các công cụ đang được dùng cho phần điều khiển/làm bài thực hành.
+
+(**7**). Vùng để Giảng viên thiết kế bài thực hành hoặc là vùng làm bài thực hành của Học viên.
+
+![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/b14ff397-3dd5-4e6e-9950-5a6422e0f2a7)
 
 # Các yêu cầu của bài luận:
