@@ -42,7 +42,7 @@ https://github.com/PhDLeToanThang/handonlabs/blob/main/pnetlab.com%20Full%20Docu
 
 ![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/4c11de78-3234-4846-a8c8-ea24e1a93295)
 
-_**Chúc giải:**_
+_**Chú giải:**_
 
 (**1**). LAB TASK: 
 - Đây là nơi Giảng viên nhúng trực tiếp tài liệu dạng PDF, URL link Video: Youtube, Hp5, isim labs, media active presenter, bài thực hành tương tác giữa giảng viên và học viên, chấm điểm tự động chuẩn quiz scorm...
