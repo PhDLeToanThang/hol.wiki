@@ -31,3 +31,12 @@ Tóm lại, "Hand on Documents" hay "Tài liệu thực hành" là cần thiết
 # 3. Tài liệu tham khảo toàn bộ về Pnetlab 4.x:
  
 https://github.com/PhDLeToanThang/handonlabs/blob/main/pnetlab.com%20Full%20Documents.pdf
+
+
+# Giải pháp sử dụng các thành phần:
+1. Máy ảo có Pnetlab6.x, iShare2.x cùng NGINX 2.x reserved proxy
+1. Tomcat9 và Guacamole 1.5.x cài plugin đóng gói như một dịch vụ ứng dụng WebLogic.
+1. Certbot 1.2x để nhận chứng chỉ Lớp cổng bảo mật (SSL) miễn phí từ Let's Encrypt.
+
+
+# Các yêu cầu của bài luận:
