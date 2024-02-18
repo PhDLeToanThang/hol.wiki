@@ -65,10 +65,10 @@ Họ chỉ sử dụng trình duyệt web để truy cập từ xa vào máy ả
 
 ![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/8536f2ba-821d-4e49-97ac-cbfe96955e96)
 
-# Giải pháp cũng sử dụng các thành phần:
-1. - Cân bằng tải (HAProxy)
-1. - Máy ảo có NGINX làm proxy reserved.
-1. - Tomcat như một dịch vụ ứng dụng.
-1. - Certbot để nhận chứng chỉ Lớp cổng bảo mật (SSL) miễn phí từ Let's Encrypt.
+# Giải pháp sử dụng các thành phần:
+1. Cân bằng tải (HAProxy 2.9)
+1. Máy ảo có NGINX 2.7 làm proxy reserved.
+1. Tomcat9 như một dịch vụ ứng dụng.
+1. Certbot 1.2.3 để nhận chứng chỉ Lớp cổng bảo mật (SSL) miễn phí từ Let's Encrypt.
 
 # Các yêu cầu của bài luận:
