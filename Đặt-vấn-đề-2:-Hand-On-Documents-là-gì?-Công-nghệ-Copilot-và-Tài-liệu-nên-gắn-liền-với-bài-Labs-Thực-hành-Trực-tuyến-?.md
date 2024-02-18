@@ -38,5 +38,26 @@ https://github.com/PhDLeToanThang/handonlabs/blob/main/pnetlab.com%20Full%20Docu
 1. Tomcat9 và Guacamole 1.5.x cài plugin đóng gói như một dịch vụ ứng dụng WebLogic.
 1. Certbot 1.2x để nhận chứng chỉ Lớp cổng bảo mật (SSL) miễn phí từ Let's Encrypt.
 
+- Màn hình người dùng khi truy cập HoL và HoD:
+
+![image](https://github.com/PhDLeToanThang/handonlabs/assets/106635733/4c11de78-3234-4846-a8c8-ea24e1a93295)
+
+Chúc giải:
+(1). LAB TASK: 
+- Đây là nơi Giảng viên nhúng trực tiếp tài liệu dạng PDF, URL link Video: Youtube, Hp5, isim labs, media active presenter, bài thực hành tương tác giữa giảng viên và học viên, chấm điểm tự động chuẩn quiz scorm...
+- Giảng viên có thể đưa các bài thực hành mẫu dự án đầy đủ như: file .ipynb (py jupyter notebook), lập trình coding mẫu vscode... giúp học viên có thể copye/paste hoặc làm bài thực hành mẫu dễ dàng thuận lợi trên trình duyệt web không cần cài bất cứ phần mềm máy cá nhân.
+
+(2). Màn/ vùng thiết kế, kéo thả các bài thực hành và các thành phần (thiết bị máy chủ, máy trạm, IoT, switch, router, firewall gateway) của Giảng viên và cũng là màn để Học viên dùng làm thực hành tương tác, từ cài/cấu hình/ triển khai/ lập trình...
+
+(3). Màn terminal giúp Giảng viên viết lệnh CLi/SSH CLI/ Unix SH/Bash shell cấu hình, triển khai vận hành các trang thiết bị có trong bài thực hành.
+và cũng là màn thực hành bằng dòng lệnh cho Học viên làm bài.
+
+(4). Màn công cụ Wireshark dùng để tracert vs Tracking các gói tin, giúp Giảng viên cũng như Học viên có công cụ để kiểm tra tình trạng vận hành, mạng VLAN, PVLAN, LBN, IoT Hub transport ... 
+
+(5). Màn hình đếm giờ Counter Down, nếu như bài thực hành cũng bị kiểm soát ở trạng thái ôn/thi/kiểm tra chất lượng - thời gian làm bài thực hành.
+
+(6). Các công cụ đang được dùng cho phần điều khiển/làm bài thực hành.
+
+(7). Vùng để Giảng viên thiết kế bài thực hành hoặc là vùng làm bài thực hành của Học viên.
 
 # Các yêu cầu của bài luận:
