@@ -1,3 +1,5 @@
+# Gói toàn bộ các mô hình thực hành trong các Nodes hoặc trong 1 POD
+
 Pod là đơn vị thực thi cơ bản của Kubernetes, Docker, Containers, Node, Virtual Machine, và nó là đơn vị nhỏ nhất và đơn giản nhất trong mô hình đối tượng của Kubernetes. 
 
 Hãy cùng tìm hiểu thêm về Pods:
